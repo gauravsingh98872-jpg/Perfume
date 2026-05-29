@@ -1,0 +1,78 @@
+/* ================= GLOBAL RESET ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #0f0f0f;
+  color: #ffffff;
+  padding-top: 80px; /* prevents content hiding behind fixed navbar */
+}
+
+/* Remove default link styling */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Buttons global smoothness */
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+/* Images responsive by default */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* Headings luxury spacing */
+h1, h2, h3, h4, h5 {
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+
+
+/* 🔔 Premium Added To Cart Popup */
+
+.cart-popup {
+  position: fixed;
+  top: 90px;
+  right: 30px;
+  background: linear-gradient(90deg, #b48a56, #e6c27a);
+  color: #111;
+  padding: 14px 28px;
+  border-radius: 40px;
+  font-weight: 600;
+  box-shadow: 0 15px 40px rgba(180,138,86,0.35);
+  animation: slideInFade 0.5s ease, fadeOut 0.5s ease 1.5s forwards;
+  z-index: 9999;
+}
+
+@keyframes slideInFade {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+}

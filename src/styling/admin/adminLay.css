@@ -1,0 +1,15 @@
+/* ===== ADMIN LAYOUT ===== */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0f172a;
+  font-family: "Poppins", sans-serif;
+}
+
+.admin-main {
+  flex: 1;
+  padding: 40px;
+  margin-left: 250px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}

@@ -1,0 +1,112 @@
+/* ===== FULL SCREEN ===== */
+.preloader {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: radial-gradient(circle at center, #111 0%, #000 80%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  overflow: hidden;
+  transition: opacity 1s ease, visibility 1s ease;
+}
+
+.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ===== SMOKE EFFECT ===== */
+/* .smoke {
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: url("https://i.ibb.co/7QpKsCX/smoke.png") repeat;
+  opacity: 0.08;
+  animation: smokeMove 20s linear infinite;
+} */
+
+@keyframes smokeMove {
+  from { transform: translateY(0); }
+  to { transform: translateY(-500px); }
+}
+
+/* ===== CONTENT ===== */
+.preloader-content {
+  text-align: center;
+  color: white;
+  position: relative;
+  z-index: 2;
+}
+
+/* PERFUME IMAGE */
+.perfume-img {
+  width: 18px;
+  margin-bottom: 20px;
+  animation: floatBottle 3s ease-in-out infinite;
+}
+
+@keyframes floatBottle {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ===== GOLD SHIMMER TEXT ===== */
+.brand {
+  font-size: 44px;
+  letter-spacing: 6px;
+  font-weight: 300;
+  margin-bottom: 10px;
+  background: linear-gradient(
+    90deg,
+    #d4af37,
+    #f9f295,
+    #d4af37
+  );
+  background-size: 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.shimmer {
+  animation: shimmer 3s infinite linear;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200%; }
+  100% { background-position: 200%; }
+}
+
+.tagline {
+  font-size: 14px;
+  letter-spacing: 3px;
+  color: #b48a56;
+  margin-bottom: 30px;
+}
+
+/* ===== LOADING LINE ===== */
+.loader-line {
+  width: 220px;
+  height: 2px;
+  background: rgba(255,255,255,0.2);
+  position: relative;
+  overflow: hidden;
+  margin: auto;
+}
+
+.loader-line::after {
+  content: "";
+  position: absolute;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: #d4af37;
+  animation: slide 2s infinite;
+}
+
+@keyframes slide {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}

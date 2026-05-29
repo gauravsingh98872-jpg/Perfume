@@ -1,0 +1,109 @@
+.admin-products-wrapper {
+  width: 100%;
+  padding: 30px 40px;
+}
+
+/* Title */
+
+.admin-title {
+  font-size: 26px;
+  margin-bottom: 25px;
+  color: gold;
+}
+
+/* Card container */
+
+.admin-products-card {
+  width: 100%;
+  background: #0f172a;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+/* Table */
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Header */
+
+.admin-table thead {
+  background: linear-gradient(90deg,#020617,#0f172a);
+}
+
+.admin-table th {
+  padding: 18px 20px;
+  text-align: left;
+  color: gold;
+  font-size: 15px;
+}
+
+/* Cells */
+
+.admin-table td {
+  padding: 18px 20px;
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Rows */
+
+.admin-table tbody tr {
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.admin-table tbody tr:hover {
+  background: rgba(255,215,0,0.05);
+}
+
+/* Column widths */
+
+.image-col {
+  width: 80px;
+}
+
+.name-col {
+  width: auto;
+}
+
+.price-col {
+  width: 120px;
+  text-align: right;
+}
+
+/* Image */
+
+.image-cell img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Price alignment */
+
+.price-cell {
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .admin-products-wrapper {
+    padding: 20px;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+}
